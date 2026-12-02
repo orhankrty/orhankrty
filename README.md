@@ -1,12 +1,12 @@
 ## 👋 Merhaba, Ben Hüseyin Orhan Kırtay
 ## ℹ️ Hakkımda
-2005 yılında Samsun’da doğdum; Samsun’da ikamet ediyorum. <br>
+2005 yılında Samsun’da doğdum.
 Yazılım, yapay zekâ, teknoloji ve AR-GE alanlarına ilgi duyuyorum. <br>
 Git ve GitHub ile versiyon kontrolü ve ekip içi iş birliği deneyimine sahibim. <br>
-Araştırma, teknik yazım ve proje geliştirme yetkinliklerimi geliştiriyorum. <br>
+Araştırma, teknik yazım ve proje yazma yetkinliklerimi geliştiriyorum. <br>
 Takım çalışması, sunum, problem çözme ve analitik düşünme becerilerine sahibim. <br>
-İleri seviye derecede, AI kodlama araçlarını her alanda efektif kullanabiliyorum. 
-(Claude Code, Gemini/Antigravity, Cursor, Codex, CLI kullanımı)
+İleri seviye derecede, üretken yapay zekâ araçlarını her alanda efektif kullanabiliyorum. <br>        
+(Claude Code, Codex, Antigravity, Cursor, ChatGPT, Gemini, CLI kullanım)
 ## 📖 Eğitim
 🎓 Samsun Üniversitesi Ön-Yüz Yazılım Geliştirme Öğrencisi. <br>
 🎓 Ankara Üniversitesi Yönetim Bilişim Sistemleri Öğrencisi. <br>
