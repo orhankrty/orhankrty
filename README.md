@@ -5,7 +5,7 @@ Yazılım, yapay zekâ, teknoloji ve AR-GE alanlarına ilgi duyuyorum. <br>
 Git ve GitHub ile versiyon kontrolü ve ekip içi iş birliği deneyimine sahibim. <br>
 Araştırma, teknik yazım ve proje yazma yetkinliklerimi geliştiriyorum. <br>
 Takım çalışması, sunum, problem çözme ve analitik düşünme becerilerine sahibim. <br>
-İleri seviye derecede, üretken yapay zekâ araçlarını her alanda efektif kullanabiliyorum. <br>        
+İleri seviye derecede, üretken yapay zekâ araçlarını her alanda efektif kullanabiliyorum.        
 (Claude Code, Codex, Antigravity, Cursor, ChatGPT, Gemini, CLI kullanım)
 ## 📖 Eğitim
 🎓 Samsun Üniversitesi Ön-Yüz Yazılım Geliştirme Öğrencisi. <br>
